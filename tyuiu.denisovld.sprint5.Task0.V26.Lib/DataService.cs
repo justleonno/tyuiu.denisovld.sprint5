@@ -6,7 +6,7 @@ namespace tyuiu.denisovld.sprint5.Task0.V26.Lib
     {
         public string SaveToFileTextData(int x)
         {
-            string pathe = Path.Combine(Directory.GetCurrentDirectory(), "OutPutFileTask0.txt");
+            string pathe = Path.Combine(Path.GetTempPath(), "OutPutFileTask0.txt");
 
 
             double f = 0.7 * Math.Pow(x, 3) + 1.52 * Math.Pow(x, 2);
