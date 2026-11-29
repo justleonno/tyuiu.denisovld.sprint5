@@ -9,7 +9,7 @@ namespace tyuiu.denisovld.sprint5.Task0.V26.Lib
             string pathe = Path.Combine(Path.GetTempPath(), "OutPutFileTask0.txt");
 
 
-            double f = 0.7 * Math.Pow(x, 3) + 1.52 * Math.Pow(x, 2);
+            double f = ((0.7 * Math.Pow(x, 3)) + (1.52 * Math.Pow(x, 2)));
             string lol = Convert.ToString(f);
             f = Math.Round(f, 3);
             File.WriteAllText(pathe, lol);

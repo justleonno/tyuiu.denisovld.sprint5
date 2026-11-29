@@ -19,9 +19,7 @@ Console.WriteLine("*************************************************************
 Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                                              *");
 Console.WriteLine("*************************************************************************************************");
 
-int x = 0;
-Console.WriteLine("Введите х");
-x = Convert.ToInt32(Console.ReadLine());
+int x = 2;
 
 Console.WriteLine("*************************************************************************************************");
 Console.WriteLine("* РЕЗУЛЬТАТ:                                                                                    *");
@@ -29,7 +27,7 @@ Console.WriteLine("*************************************************************
 
 string lol = ds.SaveToFileTextData(x);
 
-Console.WriteLine("Файл:" + lol);
+Console.WriteLine("Файл: " + lol);
 
 Console.ReadKey();
 
