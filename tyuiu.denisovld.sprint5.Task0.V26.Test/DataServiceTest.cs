@@ -1,5 +1,7 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 using tyuiu.denisovld.sprint5.Task0.V26.Lib;
+using static Microsoft.ApplicationInsights.MetricDimensionNames.TelemetryContext;
 namespace tyuiu.denisovld.sprint5.Task0.V26.Test
 {
     [TestClass]
@@ -8,7 +10,14 @@ namespace tyuiu.denisovld.sprint5.Task0.V26.Test
         [TestMethod]
         public void TestMethod1()
         {
-            Assert.AreEqual(1, 1);
+            DataService ds = new DataService();
+            string lol = @"C:\Users\leonnies\AppData\Local\Temp\OutPutFileTask0.txt";
+            FileInfo fileInfo = new FileInfo(lol);
+            bool isFile = fileInfo.Exists;
+            bool exp = true;
+            Assert.AreEqual(true, isFile);
+
+
         }
     }
 }
