@@ -15,7 +15,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\tyuiu.denisovld.sprint5.Task0.V26.Lib\tyuiu.denisovld.sprint5.Task0.V26.Lib.csproj" />
+		<ProjectReference Include="..\tyuiu.denisovld.sprint5.Task0.V26.Lib\tyuiu.denisovld.sprint5.Task0.V26.Lib.csproj" />
 	</ItemGroup>
 
 </Project>
