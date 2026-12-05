@@ -4,4 +4,14 @@
     <Project Path="tyuiu.denisovld.sprint5.Task0.V26.Test/tyuiu.denisovld.sprint5.Task0.V26.Test.csproj" />
     <Project Path="tyuiu.denisovld.sprint5.Task0.V26/tyuiu.denisovld.sprint5.Task0.V26.csproj" />
   </Folder>
+  <Folder Name="/task1/">
+    <Project Path="tyuiu.denisovld.sprint5.Task1.V28.Lib/tyuiu.denisovld.sprint5.Task1.V28.Lib.csproj" Id="6ea74046-5835-498b-bb65-d3570282af33" />
+    <Project Path="tyuiu.denisovld.sprint5.Task1.V28.Test/tyuiu.denisovld.sprint5.Task1.V28.Test.csproj" Id="d0e86444-f0c9-48ee-ab23-c13c965a25f5" />
+    <Project Path="tyuiu.denisovld.sprint5.Task1.V28/tyuiu.denisovld.sprint5.Task1.V28.csproj" Id="bcbb015f-4fb9-4beb-a410-504868f18835" />
+  </Folder>
+  <Folder Name="/task2/">
+    <Project Path="tyuiu.denisovld.sprint5.Task2.V2.Lib/tyuiu.denisovld.sprint5.Task2.V2.Lib.csproj" Id="e54f6bbc-2c4f-4fb2-b581-63e54ea63ffe" />
+    <Project Path="tyuiu.denisovld.sprint5.Task2.V2.Test/tyuiu.denisovld.sprint5.Task2.V2.Test.csproj" Id="b388f489-93ce-454a-8008-97b86ee2e3c9" />
+    <Project Path="tyuiu.denisovld.sprint5.Task2.V2/tyuiu.denisovld.sprint5.Task2.V2.csproj" Id="f1e8ea3e-eaf5-431a-8e1a-9f7edb19defc" />
+  </Folder>
 </Solution>
