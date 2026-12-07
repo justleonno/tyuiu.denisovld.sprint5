@@ -6,7 +6,7 @@ namespace tyuiu.denisovld.sprint5.Task5.V19.Lib
     {
         public double LoadFromDataFile(string path)
         {
-            string text = File.ReadAllText(@"C:\DataSprint5\InPutDataFileTask5V19.txt");
+            string text = File.ReadAllText(path);
             string[] strs = text.Split(' ');
             double max = 0;
             double min = 10000;
