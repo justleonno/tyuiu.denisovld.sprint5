@@ -12,7 +12,7 @@ namespace tyuiu.denisovld.sprint5.Task5.V19.Lib
             double min = 10000;
             foreach (string str in strs)
             {
-                if (Convert.ToDouble(str.Replace(".", ",")) < 10 && Convert.ToDouble(str.Replace(".", ",")) > -10)
+                if (Convert.ToDouble(str.Replace(".", ",")) < 10 && Convert.ToDouble(str.Replace(".", ",")) > -10 && Convert.ToDouble(str.Replace(".", ",")) == Math.Round(Convert.ToDouble(str.Replace(".", ",")), 0))
                 {
                     if (Convert.ToDouble(str.Replace(".", ",")) > max)
                     {
