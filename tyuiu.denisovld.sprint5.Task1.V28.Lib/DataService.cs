@@ -20,7 +20,7 @@ namespace tyuiu.denisovld.sprint5.Task1.V28.Lib
                 if ((i - 0.7) != 0)
                 {
                     y = ((Math.Cos(i) / (i - 0.7)) - Math.Sin(i) * 12 * i + 2);
-                    y = Math.Round(y, 3);
+                    y = Math.Round(y, 2);
                     str = Convert.ToString(y);
                     
                 }
